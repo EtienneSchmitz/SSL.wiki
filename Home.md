@@ -4,11 +4,11 @@ Introduction
 
 Equipe Première
 ---------------
-?
+NAMEC
 
 Equipe Secondaire
 -----------------
-NAMEC
+?
 
 Objectifs
 ####
