@@ -1,1 +1,1 @@
-Behavior == Comportement
+Behavior = Comportement
