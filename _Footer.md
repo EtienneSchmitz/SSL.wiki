@@ -1,2 +1,2 @@
-Behavior = Comportement
-Manager = Gestionnaire de stratégies
+* Behavior = Comportement
+* Manager = Gestionnaire de stratégies
