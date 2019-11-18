@@ -1,4 +1,5 @@
-Liste (non exhaustive) de test à créer:
+Liste (non exhaustive) des comportements de test à créer:
+==================================================
 * seeBall
 * rotation
 * translation
